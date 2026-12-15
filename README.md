@@ -49,3 +49,7 @@ Do not commit API keys or secrets. Copy `.env.example` to `.env` and use fresh T
 ## License
 
 Keliabot is released under the [MIT License](LICENSE).
+
+## Support the developer
+
+[Donate via Telegram](https://t.me/willinh023) · Message @willinh023 for donation details.
